@@ -214,6 +214,13 @@ namespace TextX.Integration
             set { _s.SetString("SwapScope", value.ToString()); }
         }
 
+        /// <summary>Font for print text whose letters the drawing's own font does not have; empty = the closest one.</summary>
+        public string PrintFallbackFont
+        {
+            get { return _s.GetString("PrintFallbackFont", string.Empty); }
+            set { _s.SetString("PrintFallbackFont", value ?? string.Empty); }
+        }
+
         public bool IncludeBlockDefinitions
         {
             get { return _s.GetBool("IncludeBlockDefinitions", true); }

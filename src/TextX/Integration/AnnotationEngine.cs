@@ -75,10 +75,12 @@ namespace TextX.Integration
         public RtlRenderMode ScreenMode = RtlRenderMode.Visual;
         public RtlRenderMode PrintMode = RtlRenderMode.Visual;
         public RtlOptions Rtl = new RtlOptions();
+        /// <summary>Font for print text whose letters the drawing's font does not have (empty: the closest one).</summary>
+        public string PrintFallbackFont;
 
         public static RenderConfig FromSettings(TextXSettings s)
         {
-            return new RenderConfig { ScreenMode = s.ScreenRtlMode, PrintMode = s.PrintRtlMode, Rtl = s.CreateRtlOptions() };
+            return new RenderConfig { ScreenMode = s.ScreenRtlMode, PrintMode = s.PrintRtlMode, Rtl = s.CreateRtlOptions(), PrintFallbackFont = s.PrintFallbackFont };
         }
 
         public RtlRenderMode ModeFor(TextState state)
@@ -462,6 +464,8 @@ namespace TextX.Integration
                 rec.SavedWrapped = ann.TextIsWrapped ? 1 : 0;
                 rec.SavedFormatWidth = ann.FormatWidth;
                 rec.SavedHAlign = (int)GetHAlign(ann);
+                rec.SavedFace = FaceOf(ann);
+                rec.SavedHeight = ann.TextHeight;
 
                 double dx = 0;
                 var te = ann as TextEntity;
@@ -482,7 +486,12 @@ namespace TextX.Integration
 
                 double width = ann.TextIsWrapped && ann.FormatWidth > 0 ? ann.FormatWidth : rec.WrapWidth;
                 double savedRecWrap = rec.WrapWidth;
+                // the print text in the same font and size as on screen (a font without the letters of the
+                // translation gets the closest font that has them, not Rhino's stand-in Arial)
+                var printFace = FontCoverage.FaceFor(rec.SavedFace, rec.TextFor(TextState.Print), cfg.PrintFallbackFont);
+                KeepLook(ann, printFace, rec.SavedHeight);
                 ComposeInto(ann, rec, TextState.Print, cfg, width);
+                KeepLook(ann, printFace, rec.SavedHeight);
                 rec.WrapWidth = savedRecWrap;
 
                 if (rec.PrintAlign != PrintAlignment.Inherit) SetHAlign(ann, ToHAlign(rec.PrintAlign));
@@ -506,15 +515,51 @@ namespace TextX.Integration
                     else if (rec.SavedWrapped == 0) wrapRequest = rec.WrapWidth > 0 && RtlText.ContainsRtl(rec.TextFor(TextState.Display)) ? rec.WrapWidth : 0;
                 }
                 double savedRecWrap = rec.WrapWidth;
+                // the screen text gets its own font and size back
+                KeepLook(ann, rec.SavedFace, rec.SavedHeight);
                 ComposeInto(ann, rec, TextState.Display, cfg, wrapRequest);
+                KeepLook(ann, rec.SavedFace, rec.SavedHeight);
                 if (rec.SavedWrapped == 0 && !RtlText.ContainsRtl(rec.TextFor(TextState.Display))) rec.WrapWidth = savedRecWrap;
 
                 rec.State = TextState.Display;
+                rec.SavedFace = null;
+                rec.SavedHeight = 0;
                 rec.SavedHAlign = -1;
                 rec.SavedWrapped = -1;
                 rec.SavedFormatWidth = 0;
                 rec.AnchorShift = null;
                 return true;
+            }
+        }
+
+        /// <summary>The font the text is set in: its own (all of it) when it has one, else its style's.</summary>
+        public static string FaceOf(AnnotationBase ann)
+        {
+            try
+            {
+                var first = ann.FirstCharFont;
+                if (first != null && !string.IsNullOrEmpty(first.QuartetName)) return first.QuartetName;
+                var style = ann.Font;
+                return style != null ? style.QuartetName : null;
+            }
+            catch
+            {
+                return null;
+            }
+        }
+
+        /// <summary>Sets the whole text in <paramref name="face"/> at <paramref name="height"/> (when given).</summary>
+        private static void KeepLook(AnnotationBase ann, string face, double height)
+        {
+            try
+            {
+                // every run of the text (the object's own style font is left as it is)
+                if (!string.IsNullOrWhiteSpace(face)) ann.SetFacename(true, face);
+                if (height > 0 && Math.Abs(ann.TextHeight - height) > 1e-9) ann.TextHeight = height;
+            }
+            catch
+            {
+                // an empty annotation has no runs to set
             }
         }
 

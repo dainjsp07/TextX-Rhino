@@ -62,6 +62,8 @@ namespace TextX.UI
         private readonly CheckBox _exportAtStart = new CheckBox { Text = "Switch at the start of Export / Save As (set automatically if Rhino does not report the PDF file name in time)" };
         private readonly DropDown _scope = new DropDown();
         private readonly CheckBox _blocks = new CheckBox { Text = "Include text inside block definitions (title blocks)" };
+        private readonly DropDown _printFont = new DropDown();
+        private const string AutomaticFont = "Closest to the text's own font (automatic)";
         private readonly DropDown _stale = new DropDown();
         private readonly CheckBox _messages = new CheckBox { Text = "Report switching in the command line" };
 
@@ -197,6 +199,8 @@ namespace TextX.UI
             l.AddRow(null, _exportAtStart);
             l.AddRow(new Label { Text = "Scope" }, _scope);
             l.AddRow(null, _blocks);
+            l.AddRow(new Label { Text = "Font for Hebrew in print" }, _printFont);
+            l.AddRow(null, new Label { Text = "Print text keeps the font and size it has on screen. When that font has no Hebrew letters, this font is used instead (Rhino would use Arial).", Wrap = WrapMode.Word });
             l.AddRow(new Label { Text = "Text edited after translation" }, _stale);
             l.AddRow(null, _messages);
             l.Add(null);
@@ -265,6 +269,13 @@ namespace TextX.UI
             _exportAtStart.Checked = _s.SwapExportsAtCommandStart;
             _scope.SelectedIndex = (int)_s.Scope;
             _blocks.Checked = _s.IncludeBlockDefinitions;
+            _printFont.Items.Add(AutomaticFont);
+            foreach (var face in TextX.Integration.FontCoverage.FontsWithHebrew()) _printFont.Items.Add(face);
+            var chosenFont = _s.PrintFallbackFont;
+            int fontIndex = 0;
+            for (int i = 1; i < _printFont.Items.Count; i++)
+                if (string.Equals(_printFont.Items[i].Text, chosenFont, StringComparison.OrdinalIgnoreCase)) fontIndex = i;
+            _printFont.SelectedIndex = fontIndex;
             _stale.SelectedIndex = (int)_s.StaleHandling;
             _messages.Checked = _s.ShowSwapMessages;
 
@@ -459,6 +470,7 @@ namespace TextX.UI
             _s.SwapExportsAtCommandStart = _exportAtStart.Checked == true;
             _s.Scope = (SwapScope)Math.Max(0, _scope.SelectedIndex);
             _s.IncludeBlockDefinitions = _blocks.Checked == true;
+            _s.PrintFallbackFont = _printFont.SelectedIndex > 0 ? _printFont.Items[_printFont.SelectedIndex].Text : string.Empty;
             _s.StaleHandling = (StaleTranslationHandling)Math.Max(0, _stale.SelectedIndex);
             _s.ShowSwapMessages = _messages.Checked == true;
 

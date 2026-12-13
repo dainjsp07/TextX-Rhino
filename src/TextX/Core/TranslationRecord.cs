@@ -60,12 +60,14 @@ namespace TextX.Core
         public const string KeyAnchorShift = Prefix + "PrintAnchorShift";
         public const string KeySavedWrapped = Prefix + "SavedWrapped";
         public const string KeySavedFormatWidth = Prefix + "SavedFormatWidth";
+        public const string KeySavedFace = Prefix + "SavedFont";
+        public const string KeySavedHeight = Prefix + "SavedTextHeight";
 
         public static readonly string[] AllKeys =
         {
             KeyVersion, KeySource, KeyTranslation, KeySourceLang, KeyTargetLang, KeyMode, KeyState, KeyPrintAlign,
             KeyAnchorToSource, KeyWrapWidth, KeyEdited, KeyProvider, KeyUpdated, KeySavedText, KeySavedHAlign,
-            KeyAnchorShift, KeySavedWrapped, KeySavedFormatWidth,
+            KeyAnchorShift, KeySavedWrapped, KeySavedFormatWidth, KeySavedFace, KeySavedHeight,
         };
 
         public const string CurrentVersion = "1";
@@ -90,6 +92,9 @@ namespace TextX.Core
         public string AnchorShift;
         public int SavedWrapped = -1;
         public double SavedFormatWidth;
+        /// <summary>The font and text height the text had on screen (kept in print, given back after).</summary>
+        public string SavedFace;
+        public double SavedHeight;
 
         /// <summary>Which logical text should be shown for the given state.</summary>
         public string TextFor(TextState state)
@@ -151,6 +156,8 @@ namespace TextX.Core
                 AnchorShift = get(KeyAnchorShift),
                 SavedWrapped = ParseInt(get(KeySavedWrapped), -1),
                 SavedFormatWidth = ParseDouble(get(KeySavedFormatWidth)),
+                SavedFace = get(KeySavedFace),
+                SavedHeight = ParseDouble(get(KeySavedHeight)),
             };
             return r;
         }
@@ -177,6 +184,8 @@ namespace TextX.Core
             set(KeyAnchorShift, swapped ? AnchorShift : null);
             set(KeySavedWrapped, swapped && SavedWrapped >= 0 ? SavedWrapped.ToString(CultureInfo.InvariantCulture) : null);
             set(KeySavedFormatWidth, swapped && SavedFormatWidth > 0 ? SavedFormatWidth.ToString("R", CultureInfo.InvariantCulture) : null);
+            set(KeySavedFace, swapped && !string.IsNullOrEmpty(SavedFace) ? SavedFace : null);
+            set(KeySavedHeight, swapped && SavedHeight > 0 ? SavedHeight.ToString("R", CultureInfo.InvariantCulture) : null);
         }
 
         public static void Remove(Action<string, string> set)

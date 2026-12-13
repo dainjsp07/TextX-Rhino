@@ -12,6 +12,15 @@ into a dated section when you release.
 
 ## [Unreleased]
 
+## [2.0.7] - 2026-12-13
+
+### Fixed
+- **Print text keeps the font and size it has on screen.** When a text was swapped to its translation for
+  printing or PDF, it could come out in Arial and at another size. The translation now takes the text's own
+  font and height, and the screen text gets them back exactly after printing. When the text's font has no
+  Hebrew letters (many Latin fonts do not), Rhino used Arial for them: the closest font that has them is
+  used instead, or the one you choose in TRSettings > Print and export > **Font for Hebrew in print**.
+
 ## [2.0.6] - 2026-11-26
 
 ### Fixed
