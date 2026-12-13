@@ -1,0 +1,135 @@
+== Building Text X 2.0.7
+  Determining projects to restore...
+  Restored D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj (in 3.27 sec).
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Export\PageImages.cs(20,34): warning CS1573: Parameter 'pdfPath' has no matching param tag in the XML comment for 'PageImages.PageImages(string, float)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Layout\OcrLayout.cs(15,58): warning CS1573: Parameter 'ocr' has no matching param tag in the XML comment for 'OcrLayout.BuildLines(OcrResult, DocPage, float, float, RenderedImageInfo, bool)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Layout\OcrLayout.cs(15,71): warning CS1573: Parameter 'page' has no matching param tag in the XML comment for 'OcrLayout.BuildLines(OcrResult, DocPage, float, float, RenderedImageInfo, bool)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Layout\OcrLayout.cs(15,96): warning CS1573: Parameter 'minConfidence' has no matching param tag in the XML comment for 'OcrLayout.BuildLines(OcrResult, DocPage, float, float, RenderedImageInfo, bool)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Layout\OcrLayout.cs(15,154): warning CS1573: Parameter 'drawing' has no matching param tag in the XML comment for 'OcrLayout.BuildLines(OcrResult, DocPage, float, float, RenderedImageInfo, bool)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Schedules\ScheduleExport.cs(199,43): warning CS1573: Parameter 's' has no matching param tag in the XML comment for 'CsvWriter.Write(Schedule, string, char)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Schedules\ScheduleExport.cs(199,53): warning CS1573: Parameter 'path' has no matching param tag in the XML comment for 'CsvWriter.Write(Schedule, string, char)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Summarizer.cs(57,55): warning CS1573: Parameter 'project' has no matching param tag in the XML comment for 'Summarizer.Summarize(DocProject, bool, int)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Summarizer.cs(57,92): warning CS1573: Parameter 'maxPoints' has no matching param tag in the XML comment for 'Summarizer.Summarize(DocProject, bool, int)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Tools\ImageText.cs(94,71): warning CS1573: Parameter 'image' has no matching param tag in the XML comment for 'ImageText.ReadAsync(GrayImage, string, IProgress<string>, CancellationToken)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Tools\ImageText.cs(94,113): warning CS1573: Parameter 'status' has no matching param tag in the XML comment for 'ImageText.ReadAsync(GrayImage, string, IProgress<string>, CancellationToken)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Tools\ImageText.cs(94,139): warning CS1573: Parameter 'ct' has no matching param tag in the XML comment for 'ImageText.ReadAsync(GrayImage, string, IProgress<string>, CancellationToken)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Tools\WritingCheck.cs(53,67): warning CS1573: Parameter 'text' has no matching param tag in the XML comment for 'WritingCheck.CheckAsync(string, string, CancellationToken)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Tools\WritingCheck.cs(53,108): warning CS1573: Parameter 'ct' has no matching param tag in the XML comment for 'WritingCheck.CheckAsync(string, string, CancellationToken)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\UI\Controls\HeroControls.cs(316,32): warning CS1573: Parameter 'text' has no matching param tag in the XML comment for 'LinePreview.Set(string, string, LineStyle, int)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\UI\Controls\HeroControls.cs(316,45): warning CS1573: Parameter 'lang' has no matching param tag in the XML comment for 'LinePreview.Set(string, string, LineStyle, int)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\UI\Controls\HeroControls.cs(316,61): warning CS1573: Parameter 'style' has no matching param tag in the XML comment for 'LinePreview.Set(string, string, LineStyle, int)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\UI\Studio\HeroArt.cs(17,42): warning CS1573: Parameter 'g' has no matching param tag in the XML comment for 'HeroArt.Draw(Graphics, RectangleF, float, RectangleF)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\UI\Studio\HeroArt.cs(17,68): warning CS1573: Parameter 'radius' has no matching param tag in the XML comment for 'HeroArt.Draw(Graphics, RectangleF, float, RectangleF)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+  TextX -> D:\a\TextX-Rhino\TextX-Rhino\src\TextX\bin\Release\net48\TextX.rhp
+
+Build succeeded.
+
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Export\PageImages.cs(20,34): warning CS1573: Parameter 'pdfPath' has no matching param tag in the XML comment for 'PageImages.PageImages(string, float)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Layout\OcrLayout.cs(15,58): warning CS1573: Parameter 'ocr' has no matching param tag in the XML comment for 'OcrLayout.BuildLines(OcrResult, DocPage, float, float, RenderedImageInfo, bool)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Layout\OcrLayout.cs(15,71): warning CS1573: Parameter 'page' has no matching param tag in the XML comment for 'OcrLayout.BuildLines(OcrResult, DocPage, float, float, RenderedImageInfo, bool)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Layout\OcrLayout.cs(15,96): warning CS1573: Parameter 'minConfidence' has no matching param tag in the XML comment for 'OcrLayout.BuildLines(OcrResult, DocPage, float, float, RenderedImageInfo, bool)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Layout\OcrLayout.cs(15,154): warning CS1573: Parameter 'drawing' has no matching param tag in the XML comment for 'OcrLayout.BuildLines(OcrResult, DocPage, float, float, RenderedImageInfo, bool)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Schedules\ScheduleExport.cs(199,43): warning CS1573: Parameter 's' has no matching param tag in the XML comment for 'CsvWriter.Write(Schedule, string, char)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Schedules\ScheduleExport.cs(199,53): warning CS1573: Parameter 'path' has no matching param tag in the XML comment for 'CsvWriter.Write(Schedule, string, char)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Summarizer.cs(57,55): warning CS1573: Parameter 'project' has no matching param tag in the XML comment for 'Summarizer.Summarize(DocProject, bool, int)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Documents\Summarizer.cs(57,92): warning CS1573: Parameter 'maxPoints' has no matching param tag in the XML comment for 'Summarizer.Summarize(DocProject, bool, int)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Tools\ImageText.cs(94,71): warning CS1573: Parameter 'image' has no matching param tag in the XML comment for 'ImageText.ReadAsync(GrayImage, string, IProgress<string>, CancellationToken)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Tools\ImageText.cs(94,113): warning CS1573: Parameter 'status' has no matching param tag in the XML comment for 'ImageText.ReadAsync(GrayImage, string, IProgress<string>, CancellationToken)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Tools\ImageText.cs(94,139): warning CS1573: Parameter 'ct' has no matching param tag in the XML comment for 'ImageText.ReadAsync(GrayImage, string, IProgress<string>, CancellationToken)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Tools\WritingCheck.cs(53,67): warning CS1573: Parameter 'text' has no matching param tag in the XML comment for 'WritingCheck.CheckAsync(string, string, CancellationToken)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\Core\Tools\WritingCheck.cs(53,108): warning CS1573: Parameter 'ct' has no matching param tag in the XML comment for 'WritingCheck.CheckAsync(string, string, CancellationToken)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\UI\Controls\HeroControls.cs(316,32): warning CS1573: Parameter 'text' has no matching param tag in the XML comment for 'LinePreview.Set(string, string, LineStyle, int)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\UI\Controls\HeroControls.cs(316,45): warning CS1573: Parameter 'lang' has no matching param tag in the XML comment for 'LinePreview.Set(string, string, LineStyle, int)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\UI\Controls\HeroControls.cs(316,61): warning CS1573: Parameter 'style' has no matching param tag in the XML comment for 'LinePreview.Set(string, string, LineStyle, int)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\UI\Studio\HeroArt.cs(17,42): warning CS1573: Parameter 'g' has no matching param tag in the XML comment for 'HeroArt.Draw(Graphics, RectangleF, float, RectangleF)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+D:\a\TextX-Rhino\TextX-Rhino\src\TextX\UI\Studio\HeroArt.cs(17,68): warning CS1573: Parameter 'radius' has no matching param tag in the XML comment for 'HeroArt.Draw(Graphics, RectangleF, float, RectangleF)' (but other parameters do) [D:\a\TextX-Rhino\TextX-Rhino\src\TextX\TextX.csproj::TargetFramework=net48]
+    19 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:05.85
+== Native libraries
+   downloading bblanchon.PDFium.Win32 160.0.8165
+   downloading Tesseract 5.2.0
+   pdfium : bblanchon.PDFium.Win32 160.0.8165
+   tesseract : Tesseract 5.2.0
+::notice title=Native libraries::pdfium = bblanchon.PDFium.Win32 160.0.8165, tesseract = Tesseract 5.2.0
+   downloading OCR data eng
+   downloading OCR data osd
+   textx_pdfium.dll              7,846,912 bytes
+   x64\leptonica-1.82.0.dll      4,168,192 bytes
+   x64\tesseract50.dll           2,788,352 bytes
+== Testing
+Note: BidiTest.txt / BidiCharacterTest.txt not found in 'D:\a\TextX-Rhino\TextX-Rhino\tests\data' - conformance suites will fail to load.
+== Unicode bidi conformance
+  skipped (BidiTest.txt / BidiCharacterTest.txt not found in D:\a\TextX-Rhino\TextX-Rhino\tests\data)
+== Unit tests
+== Document engine (PDFium, Tesseract)
+  Smoke 164 ms
+Warning. Invalid resolution 0 dpi. Using 70 instead.
+  Ocr 680 ms
+  Pipeline 2718 ms
+  ONLINE detected language: 
+  ONLINE translated 8 of 34 blocks in 2416 ms
+  ONLINE quality: p1-1 Failed: The translation service could not translate this text.
+  ONLINE quality: p1-2 Failed: The translation service could not translate this text.
+  ONLINE quality: p1-3 Failed: The translation service could not translate this text.
+  ONLINE quality: p1-4 Failed: The translation service could not translate this text.
+  ONLINE quality: p1-5 Failed: The translation service could not translate this text.
+  ONLINE quality: p1-6 Failed: The translation service could not translate this text.
+  ONLINE quality: p1-7 Failed: The translation service could not translate this text.
+  ONLINE quality: p1-9 Failed: The translation service could not translate this text.
+  ONLINE quality: p1-10 Failed: The translation service could not translate this text.
+  ONLINE quality: p1-12 Failed: The translation service could not translate this text.
+  ONLINE quality: p1-13 Failed: The translation service could not translate this text.
+  ONLINE quality: p1-14 Failed: The translation service could not translate this text.
+  ONLINE quality: p2-1 Failed: The translation service could not translate this text.
+  ONLINE quality: p2-2 Failed: The translation service could not translate this text.
+  ONLINE quality: p2-3 Failed: The translation service could not translate this text.
+  ONLINE quality: p2-4 Failed: The translation service could not translate this text.
+  ONLINE quality: p2-5 Failed: The translation service could not translate this text.
+  ONLINE quality: p3-1 Failed: The translation service could not translate this text.
+  ONLINE quality: p3-2 Failed: The translation service could not translate this text.
+  ONLINE quality: p3-3 Failed: The translation service could not translate this text.
+  ONLINE quality: p3-7 Failed: The translation service could not translate this text.
+  ONLINE quality: p3-8 Failed: The translation service could not translate this text.
+  ONLINE quality: p3-9 Failed: The translation service could not translate this text.
+  ONLINE quality: p3-11 Failed: The translation service could not translate this text.
+  ONLINE quality: p3-13 Failed: The translation service could not translate this text.
+  ONLINE quality: p3-15 Failed: The translation service could not translate this text.
+  ONLINE summary: 3 pages, about 127 words, 2 tables, 1 image. Language: English.
+ / 
+ / Key points
+ / • Les façades sont en placage de chêne avec une finition laquée mate, appliquée en atelier avant la livraison.
+ / • Le plan de travail est posé après la fixation des caissons hauts et bas.
+ / • • Vérifier les niveaux avant la pose.
+ / 
+ / Contents
+ / Cuisine – Lot 4  (p. 1)
+ /     Description des travaux  (p. 1)
+ /     Mise en œuvre  (p. 2)
+ /   Élévation cuisine  (p. 3)
+  ONLINE writing check (en-GB): Spelling mistake -> cabinet
+  ONLINE corrected: The cabinet doors is made from oak.
+  Online 4199 ms
+== Unit assertions: 556 passed, 0 failed
+ALL TESTS PASSED
+== Packaging
+Package contents:
+           501  manifest.yml
+       943,104  TextX.rhp
+        15,950  icon.png
+         8,704  misc/README.md
+        17,998  misc/CHANGELOG.md
+         1,089  misc/LICENSE.txt
+         1,189  misc/glossary-sample-he.csv
+         2,661  misc/THIRD-PARTY-NOTICES.txt
+     7,846,912  textx_pdfium.dll
+     4,168,192  x64/leptonica-1.82.0.dll
+     2,788,352  x64/tesseract50.dll
+
+Text X 2.0.7 packaged in D:\a\TextX-Rhino\TextX-Rhino\dist\v2.0.7
+  latest.json                                     945 bytes
+  release-notes.md                                676 bytes
+  SHA256SUMS.txt                                  347 bytes
+  textx-2.0.7-rh8_0-win.yak                 7,547,179 bytes
+  TextX-2.0.7-Windows.zip                   7,550,539 bytes
